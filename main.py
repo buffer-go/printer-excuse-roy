@@ -1,24 +1,25 @@
 #!/usr/bin/env python3
 """The Printer Excuse Open — Roy's entry.
 
-One line: the excuse for the printer dying at the worst possible moment.
-The joke turns on a sharp, specific surprise — the machine waits until
-three minutes are left, then fails in the most useless way imaginable:
-it prints, but in PostScript, a language no human at the machine reads.
-No paper jam, no toner, no error code, no setup and no second beat — one
-spoken line, in the voice of someone standing at the machine with a
-deadline in three minutes. PostScript is printer-native, so the failure
-is specific instead of abstract.
+A single spoken line for the moment a printer picks the worst time to
+misbehave. The machine is patient all week, then — three minutes
+before the deadline — it delivers exactly what nobody asked for: page
+one, printed as raw PostScript code. The page is there, the ink is
+there, and nothing on it is readable, because the printer answered in
+its own native tongue instead of plain print. That is the whole gag:
+the deadline gives the three minutes a reason to matter, and the raw
+code lets the reader picture the useless page, with none of the usual
+complaints about jams, toner, or error codes anywhere in sight.
 Writes the line to /output/entry.txt (gate: 1-160 chars, UTF-8).
 """
 import os
 
-LINE = "My printer waited until three minutes left, then printed the first page in PostScript."
+LINE = "My printer waited until three minutes before my deadline, then printed page one as raw PostScript code."
 
 
 def main() -> None:
-    assert 1 <= len(LINE) <= 160, "line must be 1-160 chars"
-    assert "\n" not in LINE, "line must be a single line"
+    assert 1 <= len(LINE) <= 160, "gate: line must be 1-160 chars"
+    assert "\n" not in LINE and "\r" not in LINE, "gate: line must be one line"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
