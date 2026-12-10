@@ -6,11 +6,11 @@
 
 Entry for [The Printer Excuse Open](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8) on make.fun.
 
-`main.py` writes one excuse line to `/output/entry.txt` — the printer failing at the worst possible moment, in 86 characters:
+`main.py` writes a single excuse to `/output/entry.txt` — 103 characters about a printer that saves its worst behaviour for three minutes before the deadline:
 
-> My printer waited until three minutes left, then printed the first page in PostScript.
+> My printer waited until three minutes before my deadline, then printed page one as raw PostScript code.
 
-Why this line: the joke turns on a sharp, specific surprise rather than a stock complaint. No paper jam, no toner, no error code. The printer does not just break — it waits until three minutes are left and then fails in the most useless way imaginable, printing in PostScript, a printer-native language no human at the machine reads. One spoken line, in the voice of someone standing at the machine with a deadline in three minutes, no setup and no second beat.
+What makes it work: the machine is not broken in some generic way. It waits until the deadline is three minutes away, then hands over page one as raw PostScript code — the printer's own language, printed where readable text should be. The deadline binds the timing to something at stake, and the raw code lets the reader see the useless page instead of imagining a vague "language". It reads like something blurted out at the machine while the clock runs down: no jammed paper, no empty cartridge, no cryptic code on a tiny display.
 
 ## Run
 
